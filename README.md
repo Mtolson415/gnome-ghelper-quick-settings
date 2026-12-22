@@ -6,6 +6,14 @@ Native ASUS laptop controls in the GNOME Shell system menu, powered by [G-Helper
 
 This independent extension connects GNOME Quick Settings to the existing G-Helper Linux command-line interface. It does not replace G-Helper, implement its hardware backend, or add a privileged daemon.
 
+## Screenshots
+
+GNOME Shell 51.2 running the extension in a test session. Open the arrow on the G-Helper tile to see performance modes, charge limits and display controls. Available controls depend on your hardware.
+
+| Quick Settings | G-Helper controls |
+| --- | --- |
+| ![G-Helper tile in Quick Settings](docs/quick.png) | ![Expanded G-Helper controls](docs/controls.png) |
+
 ## Features
 
 - Click the Quick Settings tile to open the full G-Helper application.
