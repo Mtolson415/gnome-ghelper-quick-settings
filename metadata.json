@@ -1,0 +1,11 @@
+{
+  "uuid": "ghelper-quick-settings@mtolson415",
+  "name": "G-Helper Quick Settings",
+  "description": "Native GNOME Quick Settings controls for G-Helper Linux with adaptive columns and scrolling.",
+  "shell-version": [
+    "51"
+  ],
+  "version": 2,
+  "url": "https://github.com/Mtolson415/gnome-ghelper-quick-settings",
+  "version-name": "0.1.0"
+}
