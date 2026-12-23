@@ -119,3 +119,7 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and
 Created as an independent community integration. Thanks to [Bansaidnes and the G-Helper Linux contributors](https://github.com/Bansaidnes/GHelper-Linux), [G-Helper](https://github.com/seerge/g-helper) and the GNOME community. Not affiliated with or endorsed by ASUS, GNOME or upstream G-Helper projects.
 
 This extension is licensed under [GPL-3.0-or-later](LICENSE). The upstream projects retain their respective licenses.
+
+---
+
+[Michael Tolson](https://github.com/Mtolson415) · [Portfolio](https://miketolson.com/)
