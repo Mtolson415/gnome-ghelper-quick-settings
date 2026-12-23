@@ -1,4 +1,7 @@
-# G-Helper Quick Settings for GNOME
+<p align="center"><img src="docs/mark.svg" width="72" alt=""></p>
+<h1 align="center">G-Helper Quick Settings for GNOME</h1>
+<p align="center">Performance modes, charging limits and display controls in GNOME Quick Settings.</p>
+<p align="center"><strong>GNOME 51</strong> &nbsp; · &nbsp; v0.1.0 &nbsp; · &nbsp; <a href="https://mtolson415.github.io/gnome-ghelper-quick-settings/">Interactive gallery</a> &nbsp; · &nbsp; <a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="https://github.com/Mtolson415/gnome-ghelper-quick-settings/issues">Report an issue</a></p>
 
 Native ASUS laptop controls in the GNOME Shell system menu, powered by [G-Helper Linux](https://github.com/Bansaidnes/GHelper-Linux).
 
@@ -34,7 +37,7 @@ GNOME Shell 51.2 running the extension in a test session. Open the arrow on the 
 | Hardware | ASUS laptop with supported Linux hardware interfaces |
 | Build tools | Node.js 22+, Bash, zip and unzip |
 
-The extension was developed on an ASUS ROG Flow Z13 (GZ302EA). The JavaScript syntax, layout simulations and extension archive have been validated. **Live GNOME rendering, device-specific operations and other laptop models still need community testing.** Do not treat unsupported devices or older GNOME versions as confirmed compatible.
+The extension was developed on an ASUS ROG Flow Z13 (GZ302EA). The JavaScript syntax, layout simulations and extension archive have been validated. The menu has been rendered in a GNOME 51.2 test session. Device operations and other laptop models still need community testing. Do not treat unsupported devices or older GNOME versions as confirmed compatible.
 
 ## Installation
 
